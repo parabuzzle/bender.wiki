@@ -27,7 +27,9 @@ heroku config:set BENDER_ENV=production
 heroku config:set BUNDLE_WITHOUT=development:standalone
 ```
 
+## Deploy to heroku
 
+`git push heroku master`
 
 ##List of Available Environment Variables:
 
