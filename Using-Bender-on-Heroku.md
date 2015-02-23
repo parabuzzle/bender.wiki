@@ -10,10 +10,22 @@ Instead of using `Bender::Config.configure` you can just set the ENV equivalents
 
 These are the minimum variables you should setup before you get started on Heroku
 
-`heroku config:set IRC_NICKNAME=my_bender_bot`
-`heroku config:set BENDER_ENV=production`
-`heroku config:set BENDER_ENV=production`
-`heroku config:set BENDER_ENV=production`
+### These setup Bender
+
+```
+heroku config:set IRC_NICKNAME=my_bender_bot
+heroku config:set BENDER_ENV=production
+heroku config:set IRC_SERVER=chat.freenode.net
+heroku config:set IRC_ROOMS=#my-awesome-room,#my-awesome-room2
+heroku config:set HTTP_SHARED_SECRET=a_secret_unique_string
+```
+
+### These prevent problems and bloat on Heroku:
+
+```
+heroku config:set BENDER_ENV=production
+heroku config:set BUNDLE_WITHOUT=development:standalone
+```
 
 
 
